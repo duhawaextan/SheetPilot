@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+*.spec
+*.exe
+*.db
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.xlsx
+*.csv
+*.docx
